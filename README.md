@@ -1,16 +1,58 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner.svg" alt="Baroleto — automação e sistemas" width="100%">
+</p>
 
-<!--
-**Baroleto/Baroleto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Olá, eu sou o Medson ⚡</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <strong>Automação, comandos elétricos e sistemas — do quadro de comando ao código.</strong>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```console
+$ whoami
+medson — fundador da Baroleto
+$ ./o-que-eu-faco --resumo
+automação residencial · rural · industrial
+quadros de comando · CLP · soft starter
+sites · sistemas · automação digital
+$ status
+construindo em público, um projeto de cada vez ▌
+```
+
+## 🔌 O que eu construo
+
+- **Baroleto Elétrica & Automação** — automação residencial, rural e industrial, quadros de comando, CLP, soft starter, planejamento de automação personalizada, câmeras, portão eletrônico e Starlink.
+- **Baroleto Labs** — sites, sistemas e automação digital, com projetos e demonstrações abertas.
+- **Aprenda** — artigos práticos de elétrica, automação e Starlink, escritos a partir do trabalho real.
+
+## 🚀 Em destaque
+
+| Projeto | O que é |
+| --- | --- |
+| [Baroleto Labs](https://baroleto.com.br/labs) | Vitrine de projetos com demonstrações e guias |
+| [Baroleto Elétrica & Automação](https://eletrica.baroleto.com.br) | Serviços e conteúdo de automação |
+| [Aprenda](https://eletrica.baroleto.com.br/blog/) | Blog prático: elétrica, automação e Starlink |
+
+## 🧰 Stack e ferramentas
+
+<p>
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-001022?style=for-the-badge&logo=html5&logoColor=7ACB16">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-001022?style=for-the-badge&logo=css3&logoColor=7ACB16">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-001022?style=for-the-badge&logo=javascript&logoColor=7ACB16">
+  <img alt="Python" src="https://img.shields.io/badge/Python-001022?style=for-the-badge&logo=python&logoColor=7ACB16">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-001022?style=for-the-badge&logo=sqlite&logoColor=7ACB16">
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-001022?style=for-the-badge&logo=cloudflare&logoColor=7ACB16">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-001022?style=for-the-badge&logo=github&logoColor=7ACB16">
+</p>
+
+**No mundo físico:** comandos elétricos · partida de motores · CLP · soft starter · sensores e alarmes · câmeras · Starlink
+
+## 📫 Onde me encontrar
+
+- 🌐 [baroleto.com.br](https://baroleto.com.br)
+- ⚡ [eletrica.baroleto.com.br](https://eletrica.baroleto.com.br)
+- 📸 [@baroletoautomacoes](https://instagram.com/baroletoautomacoes)
+
+---
+
+<p align="center"><strong>Baroleto Labs © 2026 - Feito no Brasil</strong></p>
